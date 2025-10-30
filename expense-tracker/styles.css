@@ -1,0 +1,166 @@
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+form, .expense-filter {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+fieldset {
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.expense-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.expense-filter label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.expense-filter input[type="checkbox"] {
+    width: auto;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: white;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.expense-info {
+    flex: 1;
+}
+
+.expense-name {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.expense-category {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.expense-amount {
+    font-weight: bold;
+    color: #e74c3c;
+    margin: 0 15px;
+}
+
+.expense-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.edit-btn, .delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+}
+
+.edit-btn:hover {
+    color: #3498db;
+}
+
+.delete-btn:hover {
+    color: #e74c3c;
+}
+
+.no-expenses {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 20px;
+}
+/* Добавить эти стили в конец файла */
+
+/* Стили для кнопки отмены */
+#cancel-edit {
+    background-color: #6c757d !important;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#cancel-edit:hover {
+    background-color: #5a6268 !important;
+}
+
+/* Стили для режима редактирования */
+.expense-form.editing {
+    border: 2px solid #007bff;
+}
+
+/* Подсветка редактируемого элемента */
+.expense-item.editing {
+    background-color: #e3f2fd !important;
+    border-left: 4px solid #007bff;
+}
